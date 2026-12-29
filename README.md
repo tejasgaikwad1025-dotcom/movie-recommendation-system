@@ -1,4 +1,4 @@
-🎬 Movie Recommendation System Using Content-Based Filtering
+Movie Recommendation System Using Content-Based Filtering
 
 1. Project Overview
 
@@ -16,23 +16,23 @@ The objective of this project is to develop a recommendation system that analyze
 
 3. Dataset
 
-Dataset: mymoviedb.csv
+## Dataset
 
-Total Records: 9,827 movies
+This project uses the `mymoviedb.csv` dataset containing information about 9,827 movies and 9 columns.
 
-Original Features: 9 columns
+The dataset includes:
+- Movie titles
+- Release dates
+- Movie overviews
+- Popularity scores
+- Vote counts and average ratings
+- Original languages
+- Genres
+- Poster URLs
 
-Selected features:
+**Dataset Source:** The dataset was obtained from TheiScale's YouTube project resources.
 
-Title
-
-Overview
-
-Genre
-
-Original Language
-
-Release Date
+**Important:** The dataset is not included in this repository. Download `mymoviedb.csv` from the original source and place it inside the `data` folder before running the notebook.
 
 4. Technologies Used
 
@@ -150,15 +150,16 @@ Develop a web application for interactive recommendations.
 
 10. How to Run the Project
 
-Clone this repository.
+1. Clone or download this repository.
+2. Install the required Python libraries:
 
-Install the required Python libraries.
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Download and place the dataset in the appropriate location.
-
-Open the Jupyter Notebook.
-
-Run the cells sequentially.
+3. Download `mymoviedb.csv` from the dataset source mentioned above.
+4. Place the downloaded CSV file inside the project's `data` folder.
+5. Open Jupyter Notebook and run `Movie_Recommendation_System.ipynb` from the `notebooks` folder.
 
 11. Author
 
